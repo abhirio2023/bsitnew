@@ -24,4 +24,9 @@ obj.newsite();
 		Driver.findElement(By.id("openwindow")).click();
 		Driver.close();
 	}
+
+public void method898(){
+
+system.out.println("");
+
 }
