@@ -18,6 +18,8 @@ public class facebook1 {
 		facebook1 obj1=new facebook1();
 		obj1.gmail();
 
+facebook
+
 	}
 
 	public void facebook() {
@@ -37,4 +39,7 @@ public class facebook1 {
 		
 		
 	}
+
+public void method11(){
+
 }
